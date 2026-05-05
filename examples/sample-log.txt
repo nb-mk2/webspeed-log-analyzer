@@ -1,0 +1,8 @@
+2026-04-21 09:10:01 Starting request processing
+Fin: invoice.htm 15 <---> 
+Fin: invoice.html 18 <---> 
+2026-04-21 09:10:20 Waiting for next request
+Fin: login.p 7 <---> 
+Fin: invoice.htm 12 <---> 
+Fin: login.p 9 <---> 
+Fin: report.w 30 <---> 

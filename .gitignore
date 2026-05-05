@@ -1,0 +1,26 @@
+# Editor settings
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary and local artifacts
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# Build and package folders
+bin/
+obj/
+dist/
+artifacts/
+
+# Local output folders
+output/
+results/
